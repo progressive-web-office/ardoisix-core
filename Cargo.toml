@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Progressive Web Office contributors
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+[workspace]
+members = ["crates/ardoisix-domain", "crates/ardoisix-bases"]
+resolver = "2"

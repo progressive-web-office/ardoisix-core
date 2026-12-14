@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: 2026 Sébastien Celles
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+[package]
+name = "ardoisix-bases"
+version = "0.0.1"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+publish = false
+description = "Expressions, filters and views of .base files over Markdown notes"
+
+[dependencies]
+regex = { version = "=1.13.2", default-features = false, features = ["std", "unicode"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml_ng = "=0.10.0"
