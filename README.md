@@ -1,11 +1,12 @@
 # Ardoisix Core
 
-Shared Rust libraries for native and browser applications. Both crates can be built for `wasm32-unknown-unknown`.
+Shared Rust libraries for native and browser applications. The crates can be built for `wasm32-unknown-unknown`.
 
 - **ardoisix-bases** parses a Markdown note's properties and evaluates filters, expressions and views from a YAML `.base` definition. Supply the note sources in memory using `NoteFile::markdown`, construct a `Vault`, then call `parse_base` and `run` with a `Query`. The host supplies the clock. See [the view tests](crates/ardoisix-bases/tests/views.rs).
 - **ardoisix-domain** evaluates access and proposal decisions from facts supplied by the host. An access decision requires a trusted host to enforce it.
+- **ardoisix-source-tree** validates a complete list of file and directory paths in memory, rejects ambiguous NFC/case-folded names and file/directory conflicts, and resolves local Markdown references against the original spelling of a note's parent. It has no filesystem or network access. See [the source-tree API](crates/ardoisix-source-tree/README.md).
 
-The libraries do not provide a filesystem, vault format, encryption service, network transport or user interface. Consumers select the package they need and pin the Git dependency to a commit. JavaScript consumers need a WebAssembly adapter.
+The libraries do not provide a filesystem, vault format, encryption service, network transport or user interface. Consumers select the package they need and pin the Git dependency to a commit. The source-tree package includes a JavaScript adapter for its WebAssembly build; the other crates require their own adapters.
 
 ## Checks
 
