@@ -2,5 +2,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 [workspace]
-members = ["crates/ardoisix-domain", "crates/ardoisix-bases"]
+members = ["crates/ardoisix-domain", "crates/ardoisix-bases", "crates/ardoisix-source-tree"]
 resolver = "2"
