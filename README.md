@@ -8,6 +8,17 @@ Shared Rust libraries for native and browser applications. The crates can be bui
 
 The libraries do not provide a filesystem, vault format, encryption service, network transport or user interface. Consumers select the package they need and pin the Git dependency to a commit. The source-tree package includes a JavaScript adapter for its WebAssembly build; the other crates require their own adapters.
 
+## Property summaries
+
+`ardoisix_bases::summary::property_summary(&vault)` ranks Markdown property
+names by note count and selects the most frequent non-null type.
+`property_values(&vault, name)` ranks display values and returns the matching
+note paths. A list contributes each distinct display value once per note.
+The host chooses the readable notes and their order. The library keeps up to
+10,000 properties, 500 values per requested property and 100 paths per value,
+with 200 characters per display value. Both functions operate on the same
+parsed vault as base views and are available on native and WebAssembly targets.
+
 ## Checks
 
 ```sh

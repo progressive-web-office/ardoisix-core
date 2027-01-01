@@ -16,6 +16,7 @@ pub mod date;
 pub mod eval;
 pub mod expr;
 pub mod query;
+pub mod summary;
 pub mod value;
 pub mod vault;
 
